@@ -3,7 +3,7 @@
     "description": "component codework",
     "type": "library",
     "require-dev": {
-        "phpunit/phpunit": "^9.0"
+        "phpunit/phpunit": "^9.0 || ^12.0"
     },
     "license": "MIT",
     "authors": [
